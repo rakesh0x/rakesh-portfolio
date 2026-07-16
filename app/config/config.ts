@@ -1,42 +1,32 @@
 export const config = {
 	profile: {
-		codingStartDate: "2020-01-01", // When you started coding
-		professionalStartDate: "2022-01-01", // When you started working on production apps
+		codingStartDate: "2023-01-01",
+		professionalStartDate: "2024-04-01",
 		availableForFreelance: true,
 	},
 	navigation: [
 		{ path: "/", name: "Home" },
 		{ path: "/story", name: "Story" },
 		{ path: "/projects", name: "Projects" },
-		{ path: "/resume", name: "Resume" },
-		{ path: "/community", name: "Community" },
-		{ path: "/contact", name: "Contact" },
 		{ path: "/blog", name: "Blog" },
+		{ path: "/resume", name: "Resume" },
+		{ path: "/contact", name: "Contact" },
 	],
 	companies: {
-		// ravixStudio: "https://x.com/ravixstudio/",
-		ravixStudio: "https://ravixstudio.com/",
-		avenueTicketing: "https://avenueticket.com/",
-		vibraniumSoft:
-			"https://www.linkedin.com/company/vibraniumsoft/posts/?feedView=all",
-		keizerWorks: "https://keizerworks.com/",
-		tapInvest: "https://tapinvest.in/",
-		shriProperty: "https://shriproperty.com",
-		a2infinite: "https://a2infinite.com",
+		turbochat: "https://turbochat.live",
+		chakraLabs: "https://chakra.dev",
+		aisolv: "https://aisolv.io",
+		alfastack: "https://alfastack.com",
+		geoworks: "https://geoworks.site",
+		caudal: "https://gocaudal.com",
 	},
 	education: {
-		cgcLandran: "https://www.cgc.edu.in/",
-	},
-	volunteering: {
-		hackWithIndia: "https://hackwithindia.in/",
+		niu: "https://niu.edu.in/",
 	},
 	socials: {
-		email: "hey@ayushchugh.com",
-		github: "https://github.com/aayushchugh",
-		twitter: "https://x.com/aayushchugh",
-		linkedin: "https://www.linkedin.com/in/aayushchugh/",
-		discord: "https://discord.gg/wydHwZNu8W",
-		community: "/community",
-		topmate: "https://topmate.io/aayushchugh",
+		email: "rakeshjhanda9958@gmail.com",
+		github: "https://github.com/rakesh0x",
+		twitter: "https://x.com/shittyengineer9",
+		linkedin: "https://www.linkedin.com/in/rakesh-jha-0269892b8/",
 	},
 };

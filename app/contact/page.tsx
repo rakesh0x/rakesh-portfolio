@@ -8,51 +8,51 @@ import { EnvelopeSimple } from "@phosphor-icons/react/dist/ssr";
 import { config } from "../config/config";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://ayushchugh.com"),
+	metadataBase: new URL("https://rakesh.codes"),
 	title: "Contact",
 	description:
-		"Get in touch with Ayush Chugh for freelance projects, collaborations, or job opportunities. Reach out via email or schedule a 1:1 meeting.",
+		"Get in touch with Rakesh Jha for AI consulting, freelance projects, collaborations, or job opportunities.",
 	keywords: [
-		"Contact Ayush Chugh",
-		"Hire Full Stack Developer",
+		"Contact Rakesh Jha",
+		"Hire AI Engineer",
 		"Freelance Developer India",
-		"Schedule Meeting Developer",
-		"Web Developer for Hire",
+		"AI Consulting",
+		"Full Stack Developer for Hire",
 	],
 	alternates: {
 		canonical: "/contact",
 	},
 	openGraph: {
-		title: "Contact Ayush Chugh - Hire a Full Stack Developer",
+		title: "Contact Rakesh Jha - AI Engineer & Founder",
 		description:
-			"Get in touch with Ayush Chugh for freelance projects, collaborations, or job opportunities. Reach out via email or schedule a 1:1 meeting.",
-		url: "https://ayushchugh.com/contact",
-		siteName: "Ayush Chugh's Portfolio",
+			"Get in touch with Rakesh Jha for AI consulting, freelance projects, collaborations, or job opportunities.",
+		url: "https://rakesh.codes/contact",
+		siteName: "Rakesh Jha",
 		images: [
 			{
-				url: "https://cdn.ayushchugh.com/open-graph/business-card.png",
+				url: "/ogs/ogs-bg.png",
 				width: 1200,
 				height: 630,
-				alt: "Contact Ayush Chugh - Full Stack Developer",
+				alt: "Contact Rakesh Jha",
 			},
 		],
 		type: "website",
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Contact Ayush Chugh - Hire a Full Stack Developer",
+		title: "Contact Rakesh Jha - AI Engineer & Founder",
 		description:
-			"Get in touch with Ayush Chugh for freelance projects, collaborations, or job opportunities. Reach out via email or schedule a 1:1 meeting.",
-		images: ["https://cdn.ayushchugh.com/open-graph/business-card.png"],
-		creator: "@aayushchugh",
-		site: "@aayushchugh",
+			"Get in touch with Rakesh Jha for AI consulting, freelance projects, collaborations, or job opportunities.",
+		images: ["/ogs/ogs-bg.png"],
+		creator: "@shittyengineer9",
+		site: "@shittyengineer9",
 	},
 };
 
 export default function ContactPage() {
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://ayushchugh.com" },
-		{ name: "Contact", url: "https://ayushchugh.com/contact" },
+		{ name: "Home", url: "https://rakesh.codes" },
+		{ name: "Contact", url: "https://rakesh.codes/contact" },
 	]);
 
 	return (
@@ -67,7 +67,7 @@ export default function ContactPage() {
 				Contact 📧
 			</h1>
 			<p className="sr-only">
-				Contact Ayush Chugh, Full Stack Developer available for freelance web development projects, consulting, and collaboration. Based in Chandigarh, India. Specializing in React, Next.js, TypeScript, and Node.js development. Reach out via email or book a one-on-one meeting through Topmate.
+				Contact Rakesh Jha, Full Stack AI Engineer available for AI consulting, freelance projects, and collaboration. Based in New Delhi, India. Specializing in AI, LLMs, React, Next.js, TypeScript, and Node.js development.
 			</p>
 
 			{/* Email Contact */}
@@ -85,23 +85,10 @@ export default function ContactPage() {
 
 				<Separator />
 
-				{/* Meeting Schedule Option */}
-				<h2 className="font-medium text-2xl mb-6 tracking-tight font-['monospace']">
-					Want to chat? Schedule a 1:1 with me!
-				</h2>
-				<p className="mb-6">
-					Book a time that works for you directly through Topmate:
+				<p>
+					Whether it's AI consulting, building a product together, or just a
+					conversation about tech — reach out and I'll get back to you.
 				</p>
-				<div className="not-prose mb-8">
-					<a
-						href={config.socials.topmate}
-						target="_blank"
-						rel="noopener noreferrer"
-						className="inline-flex items-center gap-2 px-6 py-3 bg-neutral-900 dark:bg-neutral-100 text-white dark:text-neutral-900 rounded-lg font-medium hover:bg-neutral-700 dark:hover:bg-neutral-300 transition-colors"
-					>
-						Schedule a meeting →
-					</a>
-				</div>
 			</div>
 		</section>
 	);

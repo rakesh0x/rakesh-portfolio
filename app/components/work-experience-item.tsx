@@ -27,8 +27,8 @@ const WorkExperienceItem: FC<WorkExperienceItemProps> = ({ job }) => {
 				<Image
 					src={job.logo}
 					alt={job.company}
-					width={20}
-					height={20}
+					width={28}
+					height={28}
 					className="mr-4"
 				/>
 				<a

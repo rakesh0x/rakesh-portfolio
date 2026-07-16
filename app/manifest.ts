@@ -2,12 +2,12 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
 	return {
-		name: "Ayush Chugh",
-		short_name: "ayushchugh",
+		name: "Rakesh Jha",
+		short_name: "rakesh0x",
 		description:
-			"Passionate full stack developer from India. On the way to master programming",
+			"Building AI products. Founder of TurboChat. Full stack AI engineer from India.",
 		start_url: "/",
-		id: "com.ayushchugh",
+		id: "com.rakesh.codes",
 		display: "standalone",
 		background_color: "#ffffff",
 		theme_color: "#000000",

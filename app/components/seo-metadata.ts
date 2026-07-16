@@ -15,13 +15,13 @@ export function generateSEOMetadata({
 	description,
 	canonical,
 	keywords = [],
-	ogImage = "https://cdn.ayushchugh.com/open-graph/business-card.png",
+	ogImage = "/ogs/ogs-bg.png",
 	type = "website",
 	publishedTime,
 }: SEOMetadataProps): Metadata {
-	const baseUrl = "https://ayushchugh.com";
+	const baseUrl = "https://rakesh.codes";
 	const fullUrl = `${baseUrl}${canonical}`;
-	const fullTitle = title === "Ayush Chugh" ? title : `${title} | Ayush Chugh`;
+	const fullTitle = title === "Rakesh Jha" ? title : `${title} | Rakesh Jha`;
 
 	const metadata: Metadata = {
 		metadataBase: new URL(baseUrl),
@@ -35,7 +35,7 @@ export function generateSEOMetadata({
 			title: fullTitle,
 			description,
 			url: fullUrl,
-			siteName: "Ayush Chugh's Portfolio",
+			siteName: "Rakesh Jha",
 			images: [
 				{
 					url: ogImage,
@@ -59,8 +59,8 @@ export function generateSEOMetadata({
 				alt: title,
 			},
 		],
-		creator: "@aayushchugh",
-		site: "@aayushchugh",
+		creator: "@shittyengineer9",
+		site: "@shittyengineer9",
 	},
 		robots: {
 			index: true,
@@ -80,9 +80,9 @@ export function generateSEOMetadata({
 
 // Common keywords across the site
 export const commonKeywords = [
-	"Ayush Chugh",
+	"Rakesh Jha",
+	"AI Engineer",
 	"Full Stack Developer",
-	"Web Developer",
 	"React",
 	"Next.js",
 	"TypeScript",

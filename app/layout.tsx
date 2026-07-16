@@ -10,24 +10,24 @@ import Cmdk from "./components/CmdK";
 import Footer from "./components/footer";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://ayushchugh.com"),
+	metadataBase: new URL("https://rakesh.codes"),
 	title: {
-		default: "Ayush Chugh - Full Stack Developer from India",
-		template: "%s | Ayush Chugh",
+		default: "Rakesh Jha - Building AI Products",
+		template: "%s | Rakesh Jha",
 	},
 	description:
-		"Ayush Chugh is a Full Stack Developer from India specializing in React, Next.js, TypeScript & Node.js. Explore projects, blog posts, and professional experience.",
+		"Rakesh Jha builds AI products. Founder of TurboChat. Full-stack AI engineer working on LLMs, RAG systems, AI agents & scalable web applications.",
 	alternates: {
 		types: {
-			"application/rss+xml": "https://ayushchugh.com/rss",
+			"application/rss+xml": "https://rakesh.codes/rss",
 		},
 	},
 	openGraph: {
-		title: "Ayush Chugh - Full Stack Developer from India",
+		title: "Rakesh Jha - Building AI Products",
 		description:
-			"Full Stack Developer from India specializing in React, Next.js, TypeScript & Node.js. Explore projects, blog posts, and professional experience.",
-		url: "https://ayushchugh.com",
-		siteName: "Ayush Chugh's Portfolio",
+			"Founder of TurboChat. Full-stack AI engineer working on LLMs, RAG systems, AI agents & scalable web applications.",
+		url: "https://rakesh.codes",
+		siteName: "Rakesh Jha",
 		locale: "en_US",
 		type: "website",
 		images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 				url: "/ogs/ogs-bg.png",
 				width: 1200,
 				height: 630,
-				alt: "Ayush Chugh - Full Stack Developer Portfolio",
+				alt: "Rakesh Jha - AI Engineer & Founder",
 			},
 		],
 	},
@@ -51,18 +51,15 @@ export const metadata: Metadata = {
 		},
 	},
 	twitter: {
-		title: "Ayush Chugh - Full Stack Developer from India",
+		title: "Rakesh Jha - Building AI Products",
 		card: "summary_large_image",
-		creator: "@aayushchugh",
-		site: "@aayushchugh",
+		creator: "@shittyengineer9",
+		site: "@shittyengineer9",
 		description:
-			"Full Stack Developer from India specializing in React, Next.js, TypeScript & Node.js. Explore projects, blog posts, and professional experience.",
+			"Founder of TurboChat. Full-stack AI engineer working on LLMs, RAG systems, AI agents & scalable web applications.",
 		images: ["/ogs/ogs-bg.png"],
 	},
 	icons: {
-		// Safari ignores media queries on <link rel="icon"> and picks the first
-		// icon, so keep an ungated light PNG/ICO fallback first. Theme switching
-		// for Chrome/Firefox comes from favicon.svg (prefers-color-scheme inside).
 		icon: [
 			{
 				url: "/favicon/favicon.ico",
@@ -112,14 +109,14 @@ export default function RootLayout({
 						__html: JSON.stringify({
 							"@context": "https://schema.org",
 							"@type": "WebSite",
-							name: "Ayush Chugh",
-							url: "https://ayushchugh.com",
+							name: "Rakesh Jha",
+							url: "https://rakesh.codes",
 							description:
-								"Full Stack Developer from India specializing in React, Next.js, TypeScript & Node.js.",
+								"Building AI products. Founder of TurboChat. Full-stack AI engineer working on LLMs, RAG systems & AI agents.",
 							author: {
 								"@type": "Person",
-								name: "Ayush Chugh",
-								url: "https://ayushchugh.com",
+								name: "Rakesh Jha",
+								url: "https://rakesh.codes",
 							},
 						}),
 					}}

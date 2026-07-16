@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import { generateBreadcrumbJsonLd } from "app/utils/jsonLd";
 import WorkExperienceItem from "../components/work-experience-item";
 import EducationItem from "../components/education-item";
-import VolunteeringItem from "../components/volunteer-item";
+
 import { config } from "../config/config";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://ayushchugh.com"),
+	metadataBase: new URL("https://rakesh.codes"),
 	title: "Resume",
 	description:
-		"Ayush Chugh's resume: Team Lead at Avenue Ticketing. Full Stack Developer experienced in React, Next.js, TypeScript & Node.js.",
+		"Rakesh Jha's resume: Founder of TurboChat. Full Stack AI Engineer experienced in AI, LLMs, React, Next.js, TypeScript & Node.js.",
 	keywords: [
-		"Ayush Chugh Resume",
+		"Rakesh Jha Resume",
+		"AI Engineer Resume",
 		"Full Stack Developer Resume",
-		"Web Developer CV",
-		"React Developer Resume",
+		"TurboChat",
 		"Software Engineer Resume",
 		"Work Experience",
 		"Hire Developer India",
@@ -25,230 +25,163 @@ export const metadata: Metadata = {
 	},
 	openGraph: {
 		type: "article",
-		url: "https://ayushchugh.com/resume",
-		title: "Resume - Full Stack Developer Experience | Ayush Chugh",
-		siteName: "Ayush Chugh's Portfolio",
+		url: "https://rakesh.codes/resume",
+		title: "Resume - Full Stack AI Engineer | Rakesh Jha",
+		siteName: "Rakesh Jha",
 		description:
-			"Team Lead at Avenue Ticketing. Full Stack Developer experienced in React, Next.js, TypeScript & Node.js.",
+			"Founder of TurboChat. Full Stack AI Engineer experienced in AI, LLMs, React, Next.js, TypeScript & Node.js.",
 		images: [
 			{
-				url: "https://cdn.ayushchugh.com/open-graph/business-card.png",
+				url: "/ogs/ogs-bg.png",
 				width: 1200,
 				height: 630,
-				alt: "Ayush Chugh's Full Stack Developer Resume",
+				alt: "Rakesh Jha's Resume",
 			},
 		],
 	},
 	twitter: {
 		card: "summary_large_image",
-		title: "Resume - Full Stack Developer Experience | Ayush Chugh",
+		title: "Resume - Full Stack AI Engineer | Rakesh Jha",
 		description:
-			"Team Lead at Avenue Ticketing. Full Stack Developer experienced in React, Next.js, TypeScript & Node.js.",
-		images: ["https://cdn.ayushchugh.com/open-graph/business-card.png"],
-		creator: "@aayushchugh",
-		site: "@aayushchugh",
+			"Founder of TurboChat. Full Stack AI Engineer experienced in AI, LLMs, React, Next.js, TypeScript & Node.js.",
+		images: ["/ogs/ogs-bg.png"],
+		creator: "@shittyengineer9",
+		site: "@shittyengineer9",
 	},
 };
 
 const resumeData = {
 	workExperience: [
 		{
-			company: "Avenue Ticketing, Inc.",
-			logo: "https://cdn.ayushchugh.com/logos/avenue.jpeg",
+			company: "TurboChat",
+			logo: "/Turbochatlogo.png",
 			location: "Remote",
-			website: config.companies.avenueTicketing,
+			website: config.companies.turbochat,
 			positions: [
 				{
-					role: "Team Lead",
-					period: "Aug 2025 - Present",
+					role: "Founder",
+					period: "Jan 2026 - Present",
 					workType: "Full-time",
 					technologies: [
-						"NodeJS",
+						"Next.js",
 						"TypeScript",
+						"RAG",
+						"LLMs",
 						"PostgreSQL",
-						// "Redis",
-						"AWS",
-						"Stripe",
-						"Docker",
-						"Railway",
+						"OpenAI",
 					],
 					responsibilities: [
-						"Developing complex end-to-end features including payment processing, event management, and user authentication systems",
-						"Building advanced TypeScript modules with complex business logic for ticket validation, pricing calculations",
-						"Implementing sophisticated error handling and data validation patterns across the entire application stack",
-						"Creating reusable components and utilities that handle complex state management and API integrations",
-						"Identifying and fixing edge cases in the codebase",
-						"Implementing monitoring and logging solutions for the application",
+						"Building TurboChat — paste a URL, get a chatbot that knows your content",
+						"Built a pipeline that crawls a site and generates a chatbot in under 10 seconds",
+						"No scraping, no embedding setup, no infra to manage. Just a single embed script",
+						"Designed response generation with source-based context to reduce hallucinations",
+						"Built a widget system that works with React, Next.js, Webflow, and plain HTML",
 					],
 				},
+			],
+		},
+		{
+			company: "Caudal AI",
+			logo: "/logos/caudal_labs_logo.jpeg",
+			location: "Remote",
+			website: config.companies.caudal,
+			positions: [
+				{
+					role: "Product Development Engineer",
+					period: "Feb 2026 - Present",
+					workType: "Full-time",
+					technologies: [
+						"AI Training",
+						"LLM Evaluation",
+						"Model Benchmarking",
+						"Python",
+						"TypeScript",
+						"Next.js",
+					],
+					responsibilities: [
+						"Built products under gocaudal that helped modern AI trainers upskill in AI training, LLM evaluation, and model benchmarking",
+						"Developed an evaluation layer for AI trainers to assess and improve their models",
+						"Worked on various AI training platforms including Snorkel, Micro1, and Handshake",
+						"Gained deep expertise in AI training pipelines, data labeling, and model evaluation workflows",
+					],
+				},
+			],
+		},
+		{
+			company: "Chakra Labs",
+			logo: "/logos/chakra_labs_logo.jpeg",
+			location: "Remote",
+			website: config.companies.chakraLabs,
+			positions: [
 				{
 					role: "Full Stack Developer",
-					period: "Apr 2025 - Aug 2025",
-					workType: "Part-time",
-					technologies: [
-						"NodeJS",
-						"TypeScript",
-						"PostgreSQL",
-						// "Redis",
-						"AWS",
-						"Stripe",
-					],
-					responsibilities: [
-						"Developing and maintaining a ticketing platform for event organizers and attendees.",
-						"Implementing secure authentication and authorization systems for organizers and users.",
-						"Optimizing server performance and implementing monitoring solutions for high-traffic events.",
-						"Re-writing legacy code to improve code quality and maintainability.",
-						"Creating and maintaining documentation for the codebase and processes.",
-					],
-				},
-			],
-		},
-		{
-			company: "Ravix Studio",
-			logo: "https://cdn.ayushchugh.com/logos/ravix-dark.png",
-			location: "On-site",
-			website: config.companies.ravixStudio,
-			positions: [
-				{
-					role: "Co-founder & CTO",
-					period: "Nov 2025 - March 2026",
+					period: "Oct 2025 - Present",
 					workType: "Full-time",
 					technologies: [
-						"NextJS",
+						"Next.js",
 						"TypeScript",
-						"NodeJS",
-						"PostgreSQL",
-						"AWS",
-						"Docker",
-						"Railway",
-					],
-					responsibilities: ["Building alot of cool stuff"],
-				},
-			],
-		},
-		{
-			company: "Vibranium Soft",
-			logo: "https://cdn.ayushchugh.com/logos/vibraniumsoft.jpeg",
-			location: "Remote",
-			website: config.companies.vibraniumSoft,
-			positions: [
-				{
-					role: "Frontend Developer",
-					period: "December 2023 - July 2025",
-					workType: "Freelance",
-					technologies: [
-						"NextJS",
-						"Redux",
-						"TypeScript",
-						"Tailwind CSS",
-						"MUI",
-					],
-					responsibilities: [
-						"Developing and maintaining a B2B flight booking platform.",
-						"Collaborating with cross-functional teams to deliver optimized solutions for the travel industry.",
-						"Implementing features for flight search, booking management, and user onboarding.",
-						"Building a user-friendly interface to enhance customer experience.",
-						"Created responsive layouts for different screen sizes and devices.",
-						"Used pooling and caching strategies to improve performance and reduce load times.",
-						"Optimized SEO by implementing proper server side rendering",
-					],
-				},
-			],
-		},
-		{
-			company: "Keizer Works",
-			logo: "https://cdn.ayushchugh.com/logos/keizer.svg",
-			location: "Remote",
-			website: config.companies.keizerWorks,
-			positions: [
-				{
-					role: "SDE",
-					period: "November 2024 - April 2025",
-					workType: "Freelance",
-					technologies: [
-						"NextJS",
-						"TypeScript",
-						"Tailwind CSS",
-						"NodeJS",
-						"PostgreSQL",
-						"Shadcn",
-					],
-					responsibilities: [
-						"Actively maintaining and contributing to open-source projects that drive innovation and collaboration within the tech community.",
-						"Developing scalable and robust applications to meet client needs and deliver impactful solutions.",
-						"Assisting in managing projects from inception to delivery, ensuring timelines, quality standards, and client expectations are met.",
-						"Supporting the operational and strategic growth of the startup by streamlining workflows and contributing to decision-making processes.",
-						"Worked with external clients of the startup and worked on internal products too",
-					],
-				},
-			],
-		},
-		{
-			company: "Tap Invest",
-			logo: "https://cdn.ayushchugh.com/logos/tapico.png",
-			location: "Remote",
-			website: config.companies.tapInvest,
-			positions: [
-				{
-					role: "Frontend Developer",
-					period: "Apr 2024 - Nov 2024",
-					workType: "Part-time",
-					technologies: [
-						"NextJS",
-						"React",
-						"TypeScript",
-						"MUI",
-						"Tailwind CSS",
-					],
-					responsibilities: [
-						"Developed internal dashboard tools for the startup using React and NextJS, improving operational efficiency",
-						"Translate design concepts into dynamic and responsive web applications.",
-						"Optimize performance and ensure accessibility to deliver user-centric solutions.",
-						"Created complex reusable components to speed up development and reduce maintenance costs.",
-					],
-				},
-			],
-		},
-		{
-			company: "Shri Property",
-			logo: "https://cdn.ayushchugh.com/logos/shriProperty.png",
-			location: "Remote",
-			website: config.companies.shriProperty,
-			positions: [
-				{
-					role: "Full-Stack Developer",
-					period: "Dec 2021 - May 2023",
-					workType: "Freelance",
-					technologies: [
-						"React",
 						"Node.js",
-						"MongoDB",
-						"Express.js",
-						"TypeScript",
+						"React",
+						"Python",
 					],
 					responsibilities: [
-						"Developed a real estate platform that simplified the process of finding and listing properties.",
-						"Led the complete development of the website, from UI/UX design to backend integrations.",
-						"Created a fully-featured admin dashboard for operations and management.",
-						"Each property is listed after going throw a proper verification process by operations team.",
+						"Working on the Dojo project — an SPA for reinforcement learning workflows",
+						"Building dashboards for monitoring and evaluating RL agents in real-time",
+						"Live training visualizations and feedback loops so researchers can iterate faster",
+						"Working closely with researchers to support whatever experiments they need",
 					],
 				},
 			],
 		},
 		{
-			company: "A2INFINITE",
-			logo: "https://cdn.ayushchugh.com/logos/a2infinite.png",
+			company: "AiSolv.io",
+			logo: "/logos/logo.png",
 			location: "Remote",
-			website: "https://a2infinite.com",
+			website: config.companies.aisolv,
 			positions: [
 				{
-					role: "Frontend Developer",
-					period: "Feb 2021 - May 2021",
-					workType: "Freelance",
-					technologies: ["HTML", "CSS", "JavaScript", "SCSS"],
+					role: "Full Stack Developer",
+					period: "Dec 2025 - Jan 2026",
+					workType: "Contract",
+					technologies: [
+						"n8n",
+						"Python",
+						"TypeScript",
+						"AI Agents",
+						"Node.js",
+					],
 					responsibilities: [
-						"Developed and maintained a platform that offers downloadable and printable practice worksheets for students.",
-						"Collaborated with the design and backend teams to ensure smooth platform functionality and user experience.",
+						"Built AI agents with n8n to automate internal workflows and customer-facing stuff",
+						"Wrote a Python agent that scrapes leads from Twitter, LinkedIn, and Google Maps",
+						"Cleaned, enriched, and deduplicated lead data so sales actually called the right people",
+						"Piped everything straight into the platform. Outbound got way more efficient.",
+					],
+				},
+			],
+		},
+		{
+			company: "Alfastack Solutions Pvt. Ltd.",
+			logo: "/logos/alfastack_solution_private_limited_logo.jpeg",
+			location: "Remote",
+			website: config.companies.alfastack,
+			positions: [
+				{
+					role: "Full Stack AI Engineer",
+					period: "Apr 2024 - Jan 2025",
+					workType: "Full-time",
+					technologies: [
+						"Frappe",
+						"LLMs",
+						"Python",
+						"JavaScript",
+						"MCP",
+						"Docker",
+					],
+					responsibilities: [
+						"Built an end-to-end AI pipeline in 3 weeks — connecting Frappe with LLMs via MCP",
+						"Automated manual ops, cut busywork by about 40%, improved customer retention",
+						"Added AI analytics for real-time decision-making on dashboards",
+						"Worked with the team on deployment, scaling, and not breaking things",
 					],
 				},
 			],
@@ -256,58 +189,19 @@ const resumeData = {
 	],
 	education: [
 		{
-			institution: "Chandigarh Group of Colleges, Landran, Punjab",
-			logo: "https://cdn.ayushchugh.com/logos/cgc-landran.png",
-			degree:
-				"Bachelor of Technology (B.Tech), Computer Science and Engineering",
-			period: "2025 - 2028",
-			location: "Chandigarh, India",
-		},
-		{
-			institution:
-				"Chandigarh College of Engineering & Technology (Diploma Wing)",
-			logo: "https://cdn.ayushchugh.com/logos/ccet.png",
-			degree: "Diploma, Computer Science and Engineering",
-			period: "2022 - 2025",
-			location: "Chandigarh, India",
-		},
-		{
-			institution: "Govt Model School Sector 35D Chandigarh India",
+			institution: "Noida International University, Noida, UP",
 			logo: "",
-			degree: "10th, School",
-			period: "2021 - 2022",
-			location: "Chandigarh, India",
-		},
-	],
-	volunteering: [
-		{
-			organization: "Hack With India-Chapter CEC-CGC",
-			logo: "https://cdn.ayushchugh.com/logos/hwi.jpeg",
-			role: "Technical Lead",
-			period: "Aug 2025 - Present",
-			location: "Chandigarh, India",
-			responsibilities: [
-				"I am responsible to manage all the technical aspects of the club and help the students to learn and grow in the field of technology.",
-			],
-		},
-		{
-			organization: "Innovation Club, CCET",
-			logo: "https://cdn.ayushchugh.com/logos/innovationclub.png",
-			role: "Team Lead",
-			period: "Oct 2023 - Nov 2024",
-			location: "Chandigarh, India",
-			responsibilities: [
-				"Leading a team to innovate and implement technology projects in the institution.",
-				"Organizing hackathons and coding competitions, encouraging student participation and skills development.",
-			],
+			degree: "B.E. Computer Science and Engineering",
+			period: "2023 - 2027",
+			location: "Noida, India",
 		},
 	],
 };
 
 export default function WorkPage() {
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://ayushchugh.com" },
-		{ name: "Resume", url: "https://ayushchugh.com/resume" },
+		{ name: "Home", url: "https://rakesh.codes" },
+		{ name: "Resume", url: "https://rakesh.codes/resume" },
 	]);
 
 	const profileJsonLd = {
@@ -315,38 +209,35 @@ export default function WorkPage() {
 		"@type": "ProfilePage",
 		mainEntity: {
 			"@type": "Person",
-			name: "Ayush Chugh",
-			url: "https://ayushchugh.com",
-			jobTitle: "Full Stack Web Developer",
+			name: "Rakesh Jha",
+			url: "https://rakesh.codes",
+			jobTitle: "Full Stack AI Engineer",
 			worksFor: [
 				{
 					"@type": "Organization",
-					name: "Avenue Ticketing",
-					url: config.companies.avenueTicketing,
+					name: "TurboChat",
+					url: config.companies.turbochat,
 				},
 				{
 					"@type": "Organization",
-					name: "Ravix Studio",
-					url: config.companies.ravixStudio,
+					name: "Chakra Labs",
+					url: config.companies.chakraLabs,
 				},
 			],
 			alumniOf: [
 				{
 					"@type": "EducationalOrganization",
-					name: "Chandigarh Group of Colleges, Landran",
-				},
-				{
-					"@type": "EducationalOrganization",
-					name: "Chandigarh College of Engineering & Technology",
+					name: "Noida International University",
 				},
 			],
 			knowsAbout: [
+				"AI",
+				"LLMs",
 				"React",
 				"Next.js",
 				"TypeScript",
 				"Node.js",
 				"PostgreSQL",
-				"AWS",
 				"Docker",
 			],
 		},
@@ -372,7 +263,7 @@ export default function WorkPage() {
 				</h1>
 			</div>
 			<p className="sr-only">
-				Professional resume of Ayush Chugh, a Full Stack Web Developer from Chandigarh, India. Currently Team Lead at Avenue Ticketing. Previously Co-founder and CTO at Ravix Studio. Experienced in React, Next.js, TypeScript, Node.js, PostgreSQL, AWS, and Docker. Work history spans from 2021 to present, including roles at Vibranium Soft, Keizer Works, Tap Invest, Shri Property, and A2INFINITE. Education includes a B.Tech in Computer Science from Chandigarh Group of Colleges and a Diploma from CCET.
+				Professional resume of Rakesh Jha, a Full Stack AI Engineer from New Delhi, India. Founder of TurboChat, building a no-code AI chatbot platform. Full Stack Developer at Chakra Labs working on RL environments. Previously at AiSolv and Alfastack Solutions. Experienced in AI, LLMs, RAG, React, Next.js, TypeScript, Node.js, PostgreSQL, and Docker. Education includes a B.E. in Computer Science from Noida International University (CGPA: 8.2).
 			</p>
 
 			{/* Work Section */}
@@ -393,15 +284,7 @@ export default function WorkPage() {
 				))}
 			</div>
 
-			<hr className="my-6 border-neutral-100 dark:border-neutral-800" />
 
-			{/* Volunteering Section */}
-			<div className="prose prose-neutral dark:prose-invert">
-				<h2 className="font-medium text-2xl mb-4">Volunteering</h2>
-				{resumeData.volunteering.map((volunteer, index) => (
-					<VolunteeringItem key={index} volunteer={volunteer} />
-				))}
-			</div>
 		</section>
 	);
 }
