@@ -144,10 +144,7 @@ export default function Page() {
 						coding tools since {usage.since}.
 					</p>
 				</div>
-				<TokenTracker days={usage.days} updated={usage.updated} />
-				<p className="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
-					Counted from the logs on my computer. Updated {usage.updatedLabel}.
-				</p>
+				<TokenTracker days={usage.days} updatedLabel={usage.updatedLabel} />
 			</div>
 
 			<Separator />

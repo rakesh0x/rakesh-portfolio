@@ -168,7 +168,7 @@ table {
 	content: none !important;
 }
 
-/* Token tracker. These are saved totals, so the "agents working now" line is hidden. */
+/* Token tracker. It knows totals, not which agents are running, so that line is hidden. */
 .token-tracker {
 	min-height: 15rem;
 }

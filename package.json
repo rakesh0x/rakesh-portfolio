@@ -8,6 +8,8 @@
     "start": "next start",
     "setup": "node ./setup.mjs",
     "usage": "node ./scripts/update-usage.mjs",
+    "usage:start": "node ./scripts/update-usage.mjs start",
+    "usage:stop": "node ./scripts/update-usage.mjs stop",
     "format": "pnpm biome format --write ./app",
     "lint": "pnpm biome lint --write ./app"
   },
