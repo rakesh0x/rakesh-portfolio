@@ -21,6 +21,12 @@ export default async function sitemap() {
 			priority: 0.8,
 		},
 		{
+			url: `${baseUrl}/opencardboard`,
+			lastModified: "2026-12-30T00:00:00.000Z",
+			changeFrequency: "monthly" as const,
+			priority: 0.9,
+		},
+		{
 			url: `${baseUrl}/resume`,
 			lastModified: "2026-07-01T00:00:00.000Z",
 			changeFrequency: "monthly" as const,

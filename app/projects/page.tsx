@@ -50,6 +50,15 @@ export const metadata: Metadata = {
 
 const projectsData = [
 	{
+		project: "OpenCardboard (100+ GitHub stars)",
+		description:
+			"An open-source video editor you talk to. Type what you want and it cuts pauses, adds captions and syncs cuts to music on a real timeline. Your video files stay on your computer.",
+		technologies: ["Electron", "React", "TypeScript", "ffmpeg", "MCP"],
+		website: "/opencardboard",
+		category: "AI",
+		workType: "Open source",
+	},
+	{
 		project: "TurboChat (600+ signups)",
 		description:
 			"Paste a website URL, get an AI chatbot that actually knows your content. No complex setup. Built with RAG so answers stay accurate. People seem to like it.",
@@ -148,7 +157,7 @@ export default function ProjectsPage() {
 					name: project.project,
 					description: project.description,
 					applicationCategory: "WebApplication",
-					url: project.website,
+					url: new URL(project.website, "https://rakeshisanengineer.tech/projects").toString(),
 				},
 			})),
 		},
