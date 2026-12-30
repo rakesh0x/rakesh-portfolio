@@ -167,3 +167,30 @@ table {
 .prose code::after {
 	content: none !important;
 }
+
+/* Token tracker. These are saved totals, so the "agents working now" line is hidden. */
+.token-tracker {
+	min-height: 15rem;
+}
+
+a-gents {
+	--accent: #0071e3;
+	margin-top: -2.9rem;
+}
+
+a-gents::part(agents) {
+	visibility: hidden;
+}
+
+a-gents h2 {
+	font-size: 1.875rem;
+	font-weight: 600;
+	letter-spacing: -0.025em;
+	line-height: 1.3;
+}
+
+@media (prefers-color-scheme: dark) {
+	a-gents {
+		--accent: #2997ff;
+	}
+}

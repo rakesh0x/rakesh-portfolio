@@ -7,6 +7,8 @@ import Separator from "./components/separator";
 import GitHubCalendar from "react-github-calendar";
 import { config } from "./config/config";
 import ExperienceCounter from "./components/experience-counter";
+import { TokenTracker } from "./components/token-tracker";
+import { getUsage } from "./data/usage";
 
 export const metadata: Metadata = {
 	metadataBase: new URL("https://rakeshisanengineer.tech"),
@@ -58,6 +60,7 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
+	const usage = getUsage();
 	const jsonLd = {
 		"@context": "https://schema.org",
 		"@type": "Person",
@@ -200,6 +203,22 @@ export default function Page() {
 				<p>
 					Frontend, backend, AI, infra — I'll work on whatever it takes to get
 					it done. I don't overthink architecture. I just start building.
+				</p>
+			</div>
+
+			<Separator />
+
+			<div className="mb-8">
+				<div className="prose prose-neutral dark:prose-invert">
+					<h2>AI Tokens</h2>
+					<p className="sr-only">
+						Rakesh Jha has used {usage.total.toLocaleString("en-US")} tokens in AI
+						coding tools since {usage.since}.
+					</p>
+				</div>
+				<TokenTracker days={usage.days} updated={usage.updated} />
+				<p className="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
+					Counted from the logs on my computer. Updated {usage.updatedLabel}.
 				</p>
 			</div>
 
