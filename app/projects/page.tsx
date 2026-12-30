@@ -68,6 +68,24 @@ const projectsData = [
 		workType: "Founder",
 	},
 	{
+		project: "Eval Trust",
+		description:
+			"When an AI agent's score drops, did the agent get worse, or did some runs crash? Move a slider to see how crashes change the score, or compare two of your own jobs in the browser.",
+		technologies: ["Python", "JavaScript", "AI evals"],
+		website: "/eval-trust",
+		category: "AI",
+		workType: "Open source",
+	},
+	{
+		project: "Tailor Check",
+		description:
+			"Finds AI resume rewrites that claim more than the original resume does without telling the person. Shows how one small prompt edit made the problem worse.",
+		technologies: ["TypeScript", "LLMs", "AI evals"],
+		website: "/tailor-check",
+		category: "AI",
+		workType: "Open source",
+	},
+	{
 		project: "GeoAI (formerly GeoWorks, beta)",
 		description:
 			"Monitors how often your brand gets cited in ChatGPT, Perplexity, Gemini, and Claude. Scans 800+ authoritative sources, finds citation gaps your competitors are exploiting, and recommends fixes. Includes a content optimizer based on KDD 2024 GEO research.",

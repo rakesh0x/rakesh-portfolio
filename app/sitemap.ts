@@ -29,6 +29,18 @@ export default async function sitemap() {
 			priority: 0.9,
 		},
 		{
+			url: `${baseUrl}/eval-trust`,
+			lastModified: "2026-12-30T00:00:00.000Z",
+			changeFrequency: "monthly" as const,
+			priority: 0.7,
+		},
+		{
+			url: `${baseUrl}/tailor-check`,
+			lastModified: "2026-12-30T00:00:00.000Z",
+			changeFrequency: "monthly" as const,
+			priority: 0.7,
+		},
+		{
 			url: `${baseUrl}/resume`,
 			lastModified: "2026-07-01T00:00:00.000Z",
 			changeFrequency: "monthly" as const,
