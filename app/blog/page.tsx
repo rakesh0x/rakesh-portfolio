@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { generateBreadcrumbJsonLd } from "app/utils/jsonLd";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: "Blog",
 	description:
 		"Thoughts on building AI products, software engineering, and things I'm learning.",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 		title: "Blog — Rakesh Jha",
 		description:
 			"Thoughts on building AI products, software engineering, and things I'm learning.",
-		url: "https://rakesh.codes/blog",
+		url: "https://rakeshisanengineer.tech/blog",
 		siteName: "Rakesh Jha",
 		images: [
 			{
@@ -45,8 +45,8 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://rakesh.codes" },
-		{ name: "Blog", url: "https://rakesh.codes/blog" },
+		{ name: "Home", url: "https://rakeshisanengineer.tech" },
+		{ name: "Blog", url: "https://rakeshisanengineer.tech/blog" },
 	]);
 
 	return (

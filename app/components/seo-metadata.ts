@@ -19,7 +19,7 @@ export function generateSEOMetadata({
 	type = "website",
 	publishedTime,
 }: SEOMetadataProps): Metadata {
-	const baseUrl = "https://rakesh.codes";
+	const baseUrl = "https://rakeshisanengineer.tech";
 	const fullUrl = `${baseUrl}${canonical}`;
 	const fullTitle = title === "Rakesh Jha" ? title : `${title} | Rakesh Jha`;
 

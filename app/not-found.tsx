@@ -40,7 +40,7 @@ export default function NotFound() {
 				<p>
 					Or if you think this is a bug,{" "}
 					<a
-						href="https://github.com/rakesh0x/rakesh.codes/issues"
+						href="https://github.com/rakesh0x/rakesh-portfolio/issues"
 						target="_blank"
 						rel="noopener noreferrer"
 						className="underline hover:no-underline"

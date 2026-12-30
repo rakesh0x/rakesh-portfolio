@@ -1,5 +1,5 @@
 export default async function sitemap() {
-	const baseUrl = "https://rakesh.codes";
+	const baseUrl = "https://rakeshisanengineer.tech";
 
 	const routes = [
 		{

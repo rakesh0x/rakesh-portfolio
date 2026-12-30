@@ -9,7 +9,7 @@ import { config } from "./config/config";
 import ExperienceCounter from "./components/experience-counter";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: "Rakesh Jha - Building AI Products",
 	description:
 		"Rakesh Jha is a full-stack AI engineer and founder of TurboChat. Building AI products, RAG systems, and scalable web applications from New Delhi, India.",
@@ -34,11 +34,11 @@ export const metadata: Metadata = {
 		title: "Rakesh Jha - Building AI Products",
 		description:
 			"Full-stack AI engineer and founder of TurboChat. Building AI products, RAG systems, and scalable web applications from New Delhi, India.",
-		url: "https://rakesh.codes",
+		url: "https://rakeshisanengineer.tech",
 		siteName: "Rakesh Jha",
 		images: [
 			{
-				url: "https://rakesh.codes/ogs/ogs-bg.png",
+				url: "https://rakeshisanengineer.tech/ogs/ogs-bg.png",
 				width: 1200,
 				height: 630,
 				alt: "Rakesh Jha - AI Engineer & Founder",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 		title: "Rakesh Jha - Building AI Products",
 		description:
 			"Full-stack AI engineer and founder of TurboChat. Building AI products, RAG systems, and scalable web applications from New Delhi, India.",
-		images: ["https://rakesh.codes/ogs/ogs-bg.png"],
+		images: ["https://rakeshisanengineer.tech/ogs/ogs-bg.png"],
 		creator: "@shittyengineer9",
 		site: "@shittyengineer9",
 	},
@@ -62,8 +62,8 @@ export default function Page() {
 		"@context": "https://schema.org",
 		"@type": "Person",
 		name: "Rakesh Jha",
-		url: "https://rakesh.codes",
-		image: "https://rakesh.codes/ogs/ogs-bg.png",
+		url: "https://rakeshisanengineer.tech",
+		image: "https://rakeshisanengineer.tech/ogs/ogs-bg.png",
 		jobTitle: "Full Stack AI Engineer",
 		worksFor: [
 			{

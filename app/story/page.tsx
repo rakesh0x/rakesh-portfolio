@@ -16,7 +16,7 @@ const ogImage = {
 };
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: "My Story",
 	description: storyDescription,
 	keywords: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
 	openGraph: {
 		type: "article",
 		locale: "en_US",
-		url: "https://rakesh.codes/story",
+		url: "https://rakeshisanengineer.tech/story",
 		title: "My Story — From Classroom Code to AI Products",
 		siteName: "Rakesh Jha",
 		description: storyDescription,
@@ -64,8 +64,8 @@ export const metadata: Metadata = {
 
 export default function StoryPage() {
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://rakesh.codes" },
-		{ name: "My Story", url: "https://rakesh.codes/story" },
+		{ name: "Home", url: "https://rakeshisanengineer.tech" },
+		{ name: "My Story", url: "https://rakeshisanengineer.tech/story" },
 	]);
 
 	const articleJsonLd = {
@@ -74,17 +74,17 @@ export default function StoryPage() {
 		headline: "My Story",
 		name: "My Story — Rakesh Jha",
 		description: storyDescription,
-		url: "https://rakesh.codes/story",
+		url: "https://rakeshisanengineer.tech/story",
 		image: ogImage.url,
 		inLanguage: "en-US",
 		mainEntityOfPage: {
 			"@type": "WebPage",
-			"@id": "https://rakesh.codes/story",
+			"@id": "https://rakeshisanengineer.tech/story",
 		},
 		author: {
 			"@type": "Person",
 			name: "Rakesh Jha",
-			url: "https://rakesh.codes",
+			url: "https://rakeshisanengineer.tech",
 			jobTitle: "Full Stack AI Engineer / Founder",
 			address: {
 				"@type": "PostalAddress",
@@ -95,7 +95,7 @@ export default function StoryPage() {
 		publisher: {
 			"@type": "Person",
 			name: "Rakesh Jha",
-			url: "https://rakesh.codes",
+			url: "https://rakeshisanengineer.tech",
 		},
 	};
 
@@ -136,7 +136,7 @@ export default function StoryPage() {
 				<h2>School and College</h2>
 				<p>
 					Grew up in New Delhi. Normal middle-class life, nothing unusual. School
-					was fine, I wasn't特别 good or特别 bad at anything. Didn't touch code
+					was fine, I wasn't especially good or especially bad at anything. Didn't touch code
 					until I joined Noida International University for CS.
 				</p>
 				<p>

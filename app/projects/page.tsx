@@ -3,7 +3,7 @@ import { generateBreadcrumbJsonLd } from "app/utils/jsonLd";
 import ProjectCard from "../components/project-card";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: "Projects",
 	description:
 		"Explore projects by Rakesh Jha: TurboChat, TrustChain, Clientside Voice AI, Shadow, and more. AI, full stack, and blockchain projects.",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 		title: "Projects - AI & Full Stack | Rakesh Jha",
 		description:
 			"Explore projects by Rakesh Jha: TurboChat, TrustChain, Clientside Voice AI, Shadow, and more. AI, full stack, and blockchain projects.",
-		url: "https://rakesh.codes/projects",
+		url: "https://rakeshisanengineer.tech/projects",
 		siteName: "Rakesh Jha",
 		images: [
 			{
@@ -132,11 +132,11 @@ export default function ProjectsPage() {
 		name: "Rakesh Jha's Projects",
 		description:
 			"Portfolio of projects built by Rakesh Jha, including AI applications and open-source contributions.",
-		url: "https://rakesh.codes/projects",
+		url: "https://rakeshisanengineer.tech/projects",
 		author: {
 			"@type": "Person",
 			name: "Rakesh Jha",
-			url: "https://rakesh.codes",
+			url: "https://rakeshisanengineer.tech",
 		},
 		mainEntity: {
 			"@type": "ItemList",
@@ -155,8 +155,8 @@ export default function ProjectsPage() {
 	};
 
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://rakesh.codes" },
-		{ name: "Projects", url: "https://rakesh.codes/projects" },
+		{ name: "Home", url: "https://rakeshisanengineer.tech" },
+		{ name: "Projects", url: "https://rakeshisanengineer.tech/projects" },
 	]);
 
 	return (

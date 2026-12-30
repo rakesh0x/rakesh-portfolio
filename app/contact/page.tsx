@@ -8,7 +8,7 @@ import { EnvelopeSimple } from "@phosphor-icons/react/dist/ssr";
 import { config } from "../config/config";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: "Contact",
 	description:
 		"Get in touch with Rakesh Jha for AI consulting, freelance projects, collaborations, or job opportunities.",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 		title: "Contact Rakesh Jha - AI Engineer & Founder",
 		description:
 			"Get in touch with Rakesh Jha for AI consulting, freelance projects, collaborations, or job opportunities.",
-		url: "https://rakesh.codes/contact",
+		url: "https://rakeshisanengineer.tech/contact",
 		siteName: "Rakesh Jha",
 		images: [
 			{
@@ -51,8 +51,8 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://rakesh.codes" },
-		{ name: "Contact", url: "https://rakesh.codes/contact" },
+		{ name: "Home", url: "https://rakeshisanengineer.tech" },
+		{ name: "Contact", url: "https://rakeshisanengineer.tech/contact" },
 	]);
 
 	return (

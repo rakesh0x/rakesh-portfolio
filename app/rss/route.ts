@@ -1,4 +1,4 @@
-const SITE_URL = process.env.APP_URL || "https://rakesh.codes";
+const SITE_URL = process.env.APP_URL || "https://rakeshisanengineer.tech";
 
 export const GET = async (req: Request) => {
 	const rss = `<?xml version="1.0" encoding="UTF-8" ?>

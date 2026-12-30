@@ -10,7 +10,7 @@ import Cmdk from "./components/CmdK";
 import Footer from "./components/footer";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: {
 		default: "Rakesh Jha - Building AI Products",
 		template: "%s | Rakesh Jha",
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
 		"Rakesh Jha builds AI products. Founder of TurboChat. Full-stack AI engineer working on LLMs, RAG systems, AI agents & scalable web applications.",
 	alternates: {
 		types: {
-			"application/rss+xml": "https://rakesh.codes/rss",
+			"application/rss+xml": "https://rakeshisanengineer.tech/rss",
 		},
 	},
 	openGraph: {
 		title: "Rakesh Jha - Building AI Products",
 		description:
 			"Founder of TurboChat. Full-stack AI engineer working on LLMs, RAG systems, AI agents & scalable web applications.",
-		url: "https://rakesh.codes",
+		url: "https://rakeshisanengineer.tech",
 		siteName: "Rakesh Jha",
 		locale: "en_US",
 		type: "website",
@@ -110,13 +110,13 @@ export default function RootLayout({
 							"@context": "https://schema.org",
 							"@type": "WebSite",
 							name: "Rakesh Jha",
-							url: "https://rakesh.codes",
+							url: "https://rakeshisanengineer.tech",
 							description:
 								"Building AI products. Founder of TurboChat. Full-stack AI engineer working on LLMs, RAG systems & AI agents.",
 							author: {
 								"@type": "Person",
 								name: "Rakesh Jha",
-								url: "https://rakesh.codes",
+								url: "https://rakeshisanengineer.tech",
 							},
 						}),
 					}}

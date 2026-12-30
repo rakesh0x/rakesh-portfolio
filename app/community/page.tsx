@@ -4,7 +4,7 @@ import { generateBreadcrumbJsonLd } from "app/utils/jsonLd";
 import { config } from "../config/config";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: "Community",
 	description:
 		"Connect with Rakesh Jha on GitHub and X (Twitter). Follow along as he builds TurboChat and other AI products.",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 		title: "Connect with Rakesh Jha",
 		description:
 			"Follow Rakesh Jha on GitHub and X (Twitter) for updates on AI products, open source projects, and more.",
-		url: "https://rakesh.codes/community",
+		url: "https://rakeshisanengineer.tech/community",
 		siteName: "Rakesh Jha",
 		images: [
 			{
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
 
 export default function CommunityPage() {
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://rakesh.codes" },
-		{ name: "Community", url: "https://rakesh.codes/community" },
+		{ name: "Home", url: "https://rakeshisanengineer.tech" },
+		{ name: "Community", url: "https://rakeshisanengineer.tech/community" },
 	]);
 
 	return (

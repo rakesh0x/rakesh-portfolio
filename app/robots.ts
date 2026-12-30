@@ -12,7 +12,7 @@ export default function robots() {
 				crawlDelay: 0,
 			},
 		],
-		sitemap: "https://rakesh.codes/sitemap.xml",
-		host: "https://rakesh.codes",
+		sitemap: "https://rakeshisanengineer.tech/sitemap.xml",
+		host: "https://rakeshisanengineer.tech",
 	};
 }

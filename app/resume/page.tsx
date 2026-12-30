@@ -6,7 +6,7 @@ import EducationItem from "../components/education-item";
 import { config } from "../config/config";
 
 export const metadata: Metadata = {
-	metadataBase: new URL("https://rakesh.codes"),
+	metadataBase: new URL("https://rakeshisanengineer.tech"),
 	title: "Resume",
 	description:
 		"Rakesh Jha's resume: Founder of TurboChat. Full Stack AI Engineer experienced in AI, LLMs, React, Next.js, TypeScript & Node.js.",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 	},
 	openGraph: {
 		type: "article",
-		url: "https://rakesh.codes/resume",
+		url: "https://rakeshisanengineer.tech/resume",
 		title: "Resume - Full Stack AI Engineer | Rakesh Jha",
 		siteName: "Rakesh Jha",
 		description:
@@ -200,8 +200,8 @@ const resumeData = {
 
 export default function WorkPage() {
 	const breadcrumbJsonLd = generateBreadcrumbJsonLd([
-		{ name: "Home", url: "https://rakesh.codes" },
-		{ name: "Resume", url: "https://rakesh.codes/resume" },
+		{ name: "Home", url: "https://rakeshisanengineer.tech" },
+		{ name: "Resume", url: "https://rakeshisanengineer.tech/resume" },
 	]);
 
 	const profileJsonLd = {
@@ -210,7 +210,7 @@ export default function WorkPage() {
 		mainEntity: {
 			"@type": "Person",
 			name: "Rakesh Jha",
-			url: "https://rakesh.codes",
+			url: "https://rakeshisanengineer.tech",
 			jobTitle: "Full Stack AI Engineer",
 			worksFor: [
 				{
