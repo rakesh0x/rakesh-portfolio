@@ -6,6 +6,7 @@ import Separator from "../components/separator";
 const siteUrl = "https://rakeshisanengineer.tech";
 const pageUrl = `${siteUrl}/opencardboard`;
 const repoUrl = "https://github.com/rakesh0x/OpenCardboard";
+const downloadUrl = `${repoUrl}/releases/latest`;
 
 const title = "OpenCardboard: Open-Source AI Video Editor That Runs Locally";
 const description =
@@ -61,6 +62,7 @@ export default function OpenCardboardPage() {
 		operatingSystem: "macOS, Windows, Linux",
 		license: "https://opensource.org/license/mit",
 		sameAs: repoUrl,
+		downloadUrl,
 		offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
 		author: { "@type": "Person", name: "Rakesh Jha", url: siteUrl },
 	};
@@ -92,15 +94,23 @@ export default function OpenCardboardPage() {
 
 			<div className="flex flex-wrap items-center gap-x-4 gap-y-2 mt-5 mb-6">
 				<a
-					href={repoUrl}
+					href={downloadUrl}
 					target="_blank"
 					rel="noopener noreferrer"
 					className="rounded-md bg-neutral-900 text-white dark:bg-white dark:text-black px-4 py-2 text-sm font-medium transition-opacity hover:opacity-80"
 				>
-					Get it on GitHub
+					Download for Mac
+				</a>
+				<a
+					href={repoUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					className="text-sm font-medium underline underline-offset-4"
+				>
+					View on GitHub
 				</a>
 				<span className="text-sm text-neutral-600 dark:text-neutral-400">
-					Free, MIT licensed, 100+ stars
+					Free, MIT licensed, 100+ stars. Needs Apple Silicon.
 				</span>
 			</div>
 
@@ -173,8 +183,17 @@ export default function OpenCardboardPage() {
 
 				<h2>Try it</h2>
 				<p>
-					There is no installer yet, so you run it from source. On a Mac, you need
-					Node 20 or newer, pnpm and Homebrew:
+					On a Mac with an Apple chip,{" "}
+					<a href={downloadUrl} target="_blank" rel="noopener noreferrer">
+						download the app
+					</a>{" "}
+					and drag it into Applications. Apple hasn&rsquo;t notarised it yet, so
+					macOS blocks it the first time. Try to open it once, then go to System
+					Settings, Privacy &amp; Security, and click &ldquo;Open Anyway&rdquo;.
+				</p>
+				<p>
+					On Windows, Linux or an Intel Mac, run it from source. You need Node 20 or
+					newer, pnpm, ffmpeg and whisper.cpp. With Homebrew on a Mac, that is:
 				</p>
 				<pre className="text-neutral-900 dark:text-neutral-100">
 					<code className="text-inherit">{quickStart}</code>
@@ -183,6 +202,20 @@ export default function OpenCardboardPage() {
 					The app window says &ldquo;Cutboard&rdquo;. That is the app&rsquo;s name;
 					OpenCardboard is the project.
 				</p>
+
+				<h2>Read more</h2>
+				<ul>
+					<li>
+						<Link href="/blog/video-editor-ai-agents-can-control">
+							How I built a video editor that AI agents can control
+						</Link>
+					</li>
+					<li>
+						<Link href="/blog/open-source-cardboard-alternatives">
+							Open-source alternatives to Cardboard
+						</Link>
+					</li>
+				</ul>
 				<p>
 					Found a bug or want a feature?{" "}
 					<a href={`${repoUrl}/issues`} target="_blank" rel="noopener noreferrer">

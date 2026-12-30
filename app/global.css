@@ -161,3 +161,9 @@ table {
 .react-activity-calendar__scroll-container {
 	scrollbar-width: none;
 }
+
+/* The typography plugin prints literal backticks around inline code. */
+.prose code::before,
+.prose code::after {
+	content: none !important;
+}
