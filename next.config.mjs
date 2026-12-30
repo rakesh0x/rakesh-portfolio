@@ -58,6 +58,13 @@ const nextConfig = {
 		],
 	},
 	trailingSlash: false,
+	// Static demos copied from their own repos.
+	rewrites() {
+		return ["eval-trust", "tailor-check"].map((name) => ({
+			source: `/${name}`,
+			destination: `/${name}/index.html`,
+		}));
+	},
 	headers() {
 		return [
 			{
