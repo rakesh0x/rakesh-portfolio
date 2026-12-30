@@ -1,3 +1,4 @@
+// Changed for this site: the count climbs for 75 seconds instead of 45, to match how often the page checks.
 // <a-gents src="https://your-relay"></a-gents>
 // Whatever the relay sends is shown as text and numbers, never run or parsed as HTML.
 import { beneath, big, brand, crowd, heat, measure, money, nameOf, short, totals } from './heat.js'
@@ -281,7 +282,7 @@ class Gents extends HTMLElement {
   }
 
   #count() {
-    const k = matchMedia('(prefers-reduced-motion:reduce)').matches ? 1 : Math.min(1, (performance.now() - this.#began) / 45_000)
+    const k = matchMedia('(prefers-reduced-motion:reduce)').matches ? 1 : Math.min(1, (performance.now() - this.#began) / 75_000)
     if (!this.#map) return
     const was = this.#all()
     this.#shown = Object.fromEntries(Object.entries(this.#to).map(([tool, n]) => [tool, k === 1 ? n : this.#from[tool] + (n - this.#from[tool]) * k]))

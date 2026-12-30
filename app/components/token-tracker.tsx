@@ -10,6 +10,8 @@ type GentsElement = HTMLElement & {
 	update(state: Record<string, unknown>): void;
 };
 
+// How far below the real total a visit starts. The widget takes 75 seconds to climb it: about 400 a second.
+const HEAD_START = 30_000;
 // GitHub allows 60 of these an hour per visitor.
 const EVERY = 75_000;
 const API = `https://api.github.com/gists/${live.gist}`;
@@ -46,8 +48,8 @@ function ago(at: number) {
  * Live token totals in the gents widget (public/gents, MIT, by Karan Handa).
  *
  * The widget climbs from the last totals it was given to the new ones. So a visit starts
- * from where the latest day began and climbs to now, then climbs again whenever more
- * tokens are used. It never goes past what was really counted.
+ * just below the total and climbs slowly to it, then climbs again whenever more tokens
+ * are used. It never goes past what was really counted.
  */
 export function TokenTracker({ days, updatedLabel }: { days: Days; updatedLabel: string }) {
 	const box = useRef<HTMLDivElement>(null);
@@ -72,8 +74,8 @@ export function TokenTracker({ days, updatedLabel }: { days: Days; updatedLabel:
 		const open = (next: Days) => {
 			const latest = Object.keys(next).sort().pop();
 			if (latest) {
-				const none = Object.keys(next[latest]).map((tool) => [tool, 0]);
-				show({ ...next, [latest]: Object.fromEntries(none) });
+				const [tool, n] = Object.entries(next[latest]).sort((a, b) => b[1] - a[1])[0];
+				show({ ...next, [latest]: { ...next[latest], [tool]: Math.max(0, n - HEAD_START) } });
 			}
 			show(next);
 		};
