@@ -134,17 +134,21 @@ export default function Page() {
 				</p>
 			</header>
 
-			<video
-				src="/launch/launch.mp4"
-				poster="/launch/poster.jpg"
-				width={1920}
-				height={1080}
-				controls
-				playsInline
-				preload="none"
-				aria-label="28-second animated introduction: a stickman Rakesh builds OpenCardboard, TurboChat and a web server. Captions are shown in the video."
-				className="w-full h-auto rounded-lg border border-neutral-200 dark:border-neutral-800"
-			/>
+			<Separator />
+
+			<div className="mb-8">
+				<div className="prose prose-neutral dark:prose-invert">
+					<h2>AI Tokens</h2>
+					<p className="sr-only">
+						Rakesh Jha has used {usage.total.toLocaleString("en-US")} tokens in AI
+						coding tools since {usage.since}.
+					</p>
+				</div>
+				<TokenTracker days={usage.days} updated={usage.updated} />
+				<p className="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
+					Counted from the logs on my computer. Updated {usage.updatedLabel}.
+				</p>
+			</div>
 
 			<Separator />
 
@@ -203,22 +207,6 @@ export default function Page() {
 				<p>
 					Frontend, backend, AI, infra — I'll work on whatever it takes to get
 					it done. I don't overthink architecture. I just start building.
-				</p>
-			</div>
-
-			<Separator />
-
-			<div className="mb-8">
-				<div className="prose prose-neutral dark:prose-invert">
-					<h2>AI Tokens</h2>
-					<p className="sr-only">
-						Rakesh Jha has used {usage.total.toLocaleString("en-US")} tokens in AI
-						coding tools since {usage.since}.
-					</p>
-				</div>
-				<TokenTracker days={usage.days} updated={usage.updated} />
-				<p className="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
-					Counted from the logs on my computer. Updated {usage.updatedLabel}.
 				</p>
 			</div>
 
