@@ -47,7 +47,6 @@ const quickStart = `brew install ffmpeg whisper-cpp
 git clone https://github.com/rakesh0x/OpenCardboard
 cd OpenCardboard
 pnpm install
-pnpm --dir apps/desktop exec electron-rebuild -f -o better-sqlite3
 pnpm dev`;
 
 export default function OpenCardboardPage() {
@@ -168,8 +167,8 @@ export default function OpenCardboardPage() {
 				<h2>Use it from Claude Code or Cursor</h2>
 				<p>
 					OpenCardboard has a built-in MCP server, so your own AI agent can edit the
-					open project. It is off by default, and the app has no switch for it yet,
-					so for now you turn it on in the app&rsquo;s settings file.
+					open project. It is off by default. To turn it on, open a project and click
+					&ldquo;MCP off&rdquo; in the top bar.
 				</p>
 
 				<h2>Try it</h2>

@@ -131,6 +131,18 @@ export default function Page() {
 				</p>
 			</header>
 
+			<video
+				src="/launch/launch.mp4"
+				poster="/launch/poster.jpg"
+				width={1920}
+				height={1080}
+				controls
+				playsInline
+				preload="none"
+				aria-label="28-second animated introduction: a stickman Rakesh builds OpenCardboard, TurboChat and a web server. Captions are shown in the video."
+				className="w-full h-auto rounded-lg border border-neutral-200 dark:border-neutral-800"
+			/>
+
 			<Separator />
 
 			<div className="mb-8 prose prose-neutral dark:prose-invert">
