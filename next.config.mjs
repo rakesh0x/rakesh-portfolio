@@ -58,12 +58,19 @@ const nextConfig = {
 		],
 	},
 	trailingSlash: false,
-	// Static demos copied from their own repos.
 	rewrites() {
-		return ["eval-trust", "tailor-check"].map((name) => ({
-			source: `/${name}`,
-			destination: `/${name}/index.html`,
-		}));
+		return [
+			// Static demos copied from their own repos.
+			...["eval-trust", "tailor-check"].map((name) => ({
+				source: `/${name}`,
+				destination: `/${name}/index.html`,
+			})),
+			// The funding newspaper is its own Vercel project.
+			...["/funding", "/funding/:path*"].map((source) => ({
+				source,
+				destination: `https://the-daily-raise.vercel.app${source}`,
+			})),
+		];
 	},
 	headers() {
 		return [
