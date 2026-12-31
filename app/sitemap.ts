@@ -23,6 +23,12 @@ export default async function sitemap() {
 			priority: 0.8,
 		},
 		{
+			url: `${baseUrl}/funding`,
+			lastModified: "2026-12-31T00:00:00.000Z",
+			changeFrequency: "hourly" as const,
+			priority: 0.9,
+		},
+		{
 			url: `${baseUrl}/opencardboard`,
 			lastModified: "2026-12-30T00:00:00.000Z",
 			changeFrequency: "monthly" as const,
