@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { SiteLink } from "./components/site-link";
 import type { Metadata } from "next";
 import { config } from "./config/config";
 
@@ -31,9 +31,9 @@ export default function NotFound() {
 				<ul>
 					{config.navigation.map(({ path, name }) => (
 						<li key={path}>
-							<Link href={path} className="underline hover:no-underline">
+							<SiteLink href={path} className="underline hover:no-underline">
 								{name}
-							</Link>
+							</SiteLink>
 						</li>
 					))}
 				</ul>

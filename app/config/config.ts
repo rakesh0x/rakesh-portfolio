@@ -9,6 +9,7 @@ export const config = {
 		{ path: "/story", name: "Story" },
 		{ path: "/projects", name: "Projects" },
 		{ path: "/blog", name: "Blog" },
+		{ path: "/funding", name: "Funding News" },
 		{ path: "/resume", name: "Resume" },
 		{ path: "/contact", name: "Contact" },
 	],

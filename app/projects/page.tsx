@@ -68,6 +68,15 @@ const projectsData = [
 		workType: "Founder",
 	},
 	{
+		project: "The Daily Raise",
+		description:
+			"A newspaper of startup funding. Every hour it reads 28 news feeds, works out who raised how much and from whom, and prints a new front page. You can search every raise by sector, country and size.",
+		technologies: ["Next.js", "TypeScript", "RSS", "Vercel Blob"],
+		website: "/funding",
+		category: "News",
+		workType: "Personal",
+	},
+	{
 		project: "Eval Trust",
 		description:
 			"When an AI agent's score drops, did the agent get worse, or did some runs crash? Move a slider to see how crashes change the score, or compare two of your own jobs in the browser.",

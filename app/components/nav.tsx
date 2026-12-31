@@ -1,8 +1,8 @@
 "use client";
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ISTClock from "./ist-clock";
 import Chip from "./chip";
+import { SiteLink } from "./site-link";
 import { config } from "../config/config";
 
 export function Navbar() {
@@ -23,14 +23,14 @@ export function Navbar() {
 					{config.navigation.map(({ path, name }) => {
 						const isActive = currentRoute === path;
 						return (
-							<Link
+							<SiteLink
 								key={path}
 								href={path}
 								aria-current={isActive ? "page" : undefined}
 								className={`transition-all hover:text-neutral-800 dark:hover:text-neutral-200 flex align-middle relative py-1 px-2${isActive ? " font-semibold" : ""}`}
 							>
 								{name}
-							</Link>
+							</SiteLink>
 						);
 					})}
 					</div>

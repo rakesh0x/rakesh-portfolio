@@ -1,8 +1,8 @@
 import type { FC } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import Separator from "./separator";
 import Chip from "./chip";
+import { SiteLink } from "./site-link";
 
 interface ProjectCardProps {
 	title: string;
@@ -38,9 +38,9 @@ const ProjectCard: FC<ProjectCardProps> = ({
 					<p className="mt-0 mb-0">{"->"}</p>
 				)}
 				<h3 className="font-medium text-xl tracking-tight mt-0 mb-0 ml-1">
-					<Link href={website} target="_blank" rel="noopener noreferrer">
+					<SiteLink href={website} target="_blank" rel="noopener noreferrer">
 						{title}
-					</Link>
+					</SiteLink>
 				</h3>
 			</div>
 			{(category || workType) && (

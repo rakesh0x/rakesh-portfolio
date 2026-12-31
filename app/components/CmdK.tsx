@@ -8,6 +8,7 @@ import CommandPalette, {
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { config } from "../config/config";
+import { isOtherApp } from "./site-link";
 
 const Example = () => {
 	const [open, setOpen] = useState<boolean>(false);
@@ -23,6 +24,7 @@ const Example = () => {
 		"/contact": "PhoneIcon",
 		"/blog": "PencilIcon",
 		"/community": "UsersIcon",
+		"/funding": "NewspaperIcon",
 	};
 
 	const filteredItems = filterItems(
@@ -34,7 +36,10 @@ const Example = () => {
 					id: path,
 					children: name,
 					icon: iconMap[path] || ("DocumentIcon" as any),
-					onClick: () => router.push(path),
+					onClick: () =>
+						isOtherApp(path)
+							? window.location.assign(path)
+							: router.push(path),
 				})),
 			},
 		],
