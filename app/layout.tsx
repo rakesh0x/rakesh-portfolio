@@ -4,6 +4,7 @@ import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { Navbar } from "./components/nav";
 import { GoogleAnalytics } from "@next/third-parties/google";
+import { Analytics } from "@vercel/analytics/next";
 
 import { PreloadResources } from "./preload";
 import Cmdk from "./components/CmdK";
@@ -139,6 +140,7 @@ export default function RootLayout({
 					<Footer />
 					<PreloadResources />
 				</main>
+				<Analytics />
 			</body>
 			{process.env.GOOGLE_ANALYTICS_ID &&
 				process.env.NODE_ENV === "production" && (
