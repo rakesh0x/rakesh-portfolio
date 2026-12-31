@@ -59,18 +59,19 @@ const nextConfig = {
 	},
 	trailingSlash: false,
 	rewrites() {
-		return [
-			// Static demos copied from their own repos.
-			...["eval-trust", "tailor-check"].map((name) => ({
-				source: `/${name}`,
-				destination: `/${name}/index.html`,
-			})),
-			// The funding newspaper is its own Vercel project.
-			...["/funding", "/funding/:path*"].map((source) => ({
+		return {
+			// The funding newspaper is its own Vercel project. This has to come first:
+			// later, Vercel has already renamed the paper's data requests to .rsc files.
+			beforeFiles: ["/funding", "/funding/:path*"].map((source) => ({
 				source,
 				destination: `https://the-daily-raise.vercel.app${source}`,
 			})),
-		];
+			// Static demos copied from their own repos.
+			afterFiles: ["eval-trust", "tailor-check"].map((name) => ({
+				source: `/${name}`,
+				destination: `/${name}/index.html`,
+			})),
+		};
 	},
 	headers() {
 		return [
