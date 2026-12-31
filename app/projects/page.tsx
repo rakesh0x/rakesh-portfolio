@@ -70,7 +70,7 @@ const projectsData = [
 	{
 		project: "The Daily Raise",
 		description:
-			"A newspaper of startup funding. Every hour it reads 28 news feeds, works out who raised how much and from whom, and prints a new front page. You can search every raise by sector, country and size.",
+			"A newspaper of startup funding that updates itself while you read. All day it reads 28 news feeds and works out who raised how much and from whom. You can search every raise by sector, country and size.",
 		technologies: ["Next.js", "TypeScript", "RSS", "Vercel Blob"],
 		website: "/funding",
 		category: "News",
